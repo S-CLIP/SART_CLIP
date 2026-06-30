@@ -1,0 +1,19 @@
+﻿# Install the PyTorch build that matches your CUDA version first.
+# Example:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+
+torch
+torchvision
+numpy
+Pillow
+tqdm
+ftfy
+regex
+pandas
+scikit-learn
+scipy
+h5py
+matplotlib
+
+clip @ git+https://github.com/openai/CLIP.git
+git+https://github.com/fra31/auto-attack.git
